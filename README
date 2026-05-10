@@ -1,0 +1,51 @@
+# 🧠 StudyGenie AI — RAG-Based Study Assistant (Streamlit App)
+
+StudyGenie AI is an intelligent **Retrieval-Augmented Generation (RAG)** system built to help students learn faster by interacting with their study material through an AI-powered interface built using **Streamlit**.
+
+---
+
+## 🚀 Features
+
+- 📄 Upload PDFs or text documents
+- 🔍 Semantic search using vector embeddings
+- 🤖 AI-powered question answering (RAG pipeline)
+- 💬 Interactive chat interface using **Streamlit**
+- 🧠 Context-aware responses from uploaded files
+- ⚡ Fast retrieval using vector database (FAISS/ChromaDB)
+- 📊 Simple and clean UI for students
+
+---
+
+## 🖥️ UI Preview
+
+👉 Built using **Streamlit**, providing:
+- Chat-like Q/A interface
+- File upload panel
+- Instant AI responses
+- Lightweight web app (no frontend framework needed)
+
+---
+
+## 🏗️ System Architecture
+
+1. **Document Upload (Streamlit UI)**
+2. **Text Extraction & Chunking**
+3. **Embedding Generation**
+4. **Vector Database Storage**
+5. **Retrieval (Similarity Search)**
+6. **LLM Response Generation (RAG)**
+
+---
+
+## 🧰 Tech Stack
+
+- 🐍 Python
+- 🎈 Streamlit (Frontend UI)
+- 🧠 LangChain / RAG Pipeline
+- 🔍 FAISS / ChromaDB (Vector Database)
+- 🤖 OpenAI / LLM API (if used)
+- ⚡ PyTorch / Transformers (if used)
+
+---
+
+## 📁 Project Structure
